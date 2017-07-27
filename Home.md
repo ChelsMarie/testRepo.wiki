@@ -1,1 +1,1 @@
-Welcome to the testRepo wiki!
+[Link to second wiki](https://github.com/ChelsMarie/testRepo/wiki)
